@@ -1,0 +1,21 @@
+POLYMORPHISM:
+    In python lets you the same function name for different types of object.
+
+    1.This means one function or method can act in many forms
+    2.It makes your code flexible and easy to manage.
+    3.It helps you write code that can work with various objects.
+    4.You do not need to know their  exact type
+    5.This save time.
+    6.it also makes your programs more adaptable.
+    
+    3 Ways to use polymorphism in python in a few days 
+    
+    1.you can use polymorism in python in a few ways:
+    2.with built in functions : Python's own functions often use polmorphism.
+    3.With class method : Differnt classess can have methods that shear the same name.
+    4 With inhertiance method overiding : child class can change methods they gets from their parent classes 
+
+   POLYMORPHISM WITH BUILT IN FUNCTIONS 
+     
+    May buit 
+    
